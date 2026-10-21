@@ -16,7 +16,7 @@ public class SectionTrigger : MonoBehaviour
     {
         if (other.gameObject.CompareTag("NewWallTrigger"))
         {
-            Instantiate(TunnelSection, new Vector3(0,0, -10f), Quaternion.identity);
+            Instantiate(TunnelSection, new Vector3(0,0, -22), Quaternion.identity);
         }
     }
 }
