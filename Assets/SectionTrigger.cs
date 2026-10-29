@@ -10,13 +10,14 @@ using UnityEngine;
 
 public class SectionTrigger : MonoBehaviour
 {
-    public GameObject TunnelSection;
+    public GameObject[] TunnelSections;
 
     private void OnTriggerEnter(Collider other)
     {
         if (other.gameObject.CompareTag("NewWallTrigger"))
         {
-            Instantiate(TunnelSection, new Vector3(0,0, -22), Quaternion.identity);
+            int index = Random.Range(0, TunnelSections.Length);
+            Instantiate(TunnelSections[index], new Vector3(0, 0, -22), Quaternion.identity);
         }
     }
 }
