@@ -20,14 +20,11 @@ public class MenuPlayer : MonoBehaviour
     {
         float moveInput = Input.GetAxis("Horizontal");
         rb.linearVelocity = new Vector2(moveInput * moveSpeed, rb.linearVelocity.y);
-    }
-    public void Jump(InputAction.CallbackContext cntx) //cntx means context.
-    {
-        if (cntx.started)
+        if (Input.GetKeyDown(KeyCode.Space))
         {
             Debug.Log("Jumped");
             rb.linearVelocity = new Vector2(rb.linearVelocity.x, jumpForce);
         }
-        
     }
+    
 }
