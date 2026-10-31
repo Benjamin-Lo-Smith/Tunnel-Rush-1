@@ -18,9 +18,10 @@ public class MenuPlayer : MonoBehaviour
     
     void Update()
     {
-        float moveInput = Input.GetAxis("Horizontal");
+        float moveInput = Input.GetAxis("Horizontal"); //Allows the player to use a/d or leftArrow/rightArrow for moving left and right.
         rb.linearVelocity = new Vector2(moveInput * moveSpeed, rb.linearVelocity.y);
-        if (Input.GetKeyDown(KeyCode.Space))
+
+        if (Input.GetKeyDown(KeyCode.Space) || Input.GetKeyDown(KeyCode.W) || Input.GetKeyDown(KeyCode.UpArrow))
         {
             Debug.Log("Jumped");
             rb.linearVelocity = new Vector2(rb.linearVelocity.x, jumpForce);

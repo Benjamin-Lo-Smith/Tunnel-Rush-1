@@ -11,11 +11,13 @@ public class MenuScore : MonoBehaviour
 
     private void Start()
     {
-        scoreText = GameObject.FindWithTag("MenuScoreText").GetComponent<TextMeshProUGUI>(); //sends the score amount to the textmesh
+        //NOTE: MenuScoreText (the canvas object) needs to be equipped with the tag called 'MenuScoreText'
+        scoreText = GameObject.FindWithTag("MenuScoreText").GetComponent<TextMeshProUGUI>(); //sends the score amount to the textmesh.
     }
 
     private void OnTriggerEnter(Collider collision)
     {
+        //NOTE: the object called MenuPlayer needs to be equipped with the built-in tag called 'Player'
         if(collision.gameObject.tag == "Player") //if player colides with object, increase score.
         {
             Debug.Log("Score go up");
