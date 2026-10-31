@@ -127,8 +127,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f7a30b2111831e44f870786adf4b7d02, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MenuPlayer
-  moveSpeed: 50
+  moveSpeed: 60
   jumpForce: 40
+  FallSpeed: 80
 --- !u!54 &3954175140143705623
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -281,6 +282,10 @@ MonoBehaviour:
       m_Calls: []
     m_ActionId: 9caa3d8a-6b2f-4e8e-8bad-6ede561bd9be
     m_ActionName: UI/TrackedDeviceOrientation
+  - m_PersistentCalls:
+      m_Calls: []
+    m_ActionId: daacf523-e3d5-4c9a-9410-01caf73fff39
+    m_ActionName: 'Player/InTunnelJump[/Keyboard/space,/Keyboard/w,/Keyboard/upArrow]'
   m_NeverAutoSwitchControlSchemes: 0
   m_DefaultControlScheme: Keyboard&Mouse
   m_DefaultActionMap: Player
