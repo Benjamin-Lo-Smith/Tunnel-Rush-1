@@ -23,7 +23,7 @@ public class PlayerMovement : MonoBehaviour
     
 
 
-    //if the player presses the Left Arrow Key
+    //if the player presses the Left Arrow Key / 'A'
     public void Left(InputAction.CallbackContext cntxLeft) //cntx means context
     {
         if (cntxLeft.started && !PauseMenuBehavior.isPaused)
@@ -80,7 +80,7 @@ public class PlayerMovement : MonoBehaviour
         }
     }
 
-    //if the player presses the Right Arrow Key
+    //if the player presses the Right Arrow Key / 'D'
     public void Right(InputAction.CallbackContext cntxRight)
     {
         if (cntxRight.started && !PauseMenuBehavior.isPaused)
@@ -135,11 +135,70 @@ public class PlayerMovement : MonoBehaviour
                 BottomCenter();
             }
         }
-        
-        
     }
 
-    
+    //if the player presses the Up Arrow Key / 'W' / Spacebar
+    public void Jump(InputAction.CallbackContext cntxJump) //I don't actually know if the cntx need different names, just playing it safe
+    {
+        if (cntxJump.started && !PauseMenuBehavior.isPaused)
+        {
+            Debug.Log("Jump " + cntxJump.phase);
+            if (bottomCenter)
+            {
+                bottomCenter = false;
+                topCenter = true;
+                TopCenter();
+            }
+            else if (bottomRight)
+            {
+                bottomRight = false;
+                topLeft = true;
+                TopLeft();
+            }
+            else if (farRight)
+            {
+                farRight = false;
+                farLeft = true;
+                FarLeft();
+            }
+            else if (topRight)
+            {
+                topRight = false;
+                bottomLeft = true;
+                BottomLeft();
+            }
+            else if (topCenter)
+            {
+                topCenter = false;
+                bottomCenter = true;
+                BottomCenter();
+            }
+            else if (topLeft)
+            {
+                topLeft = false;
+                bottomRight = true;
+                BottomRight();
+            }
+            else if (farLeft)
+            {
+                farLeft = false;
+                farRight = true;
+                FarRight();
+            }
+            else if (bottomLeft)
+            {
+                bottomLeft = false;
+                topRight = true;
+                TopRight();
+            }
+        }
+    }
+
+
+
+
+
+
 
 
     public void BottomCenter() //used when the player wishes to teleport to the bottom-center section of the tunnel

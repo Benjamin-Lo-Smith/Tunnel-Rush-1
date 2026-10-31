@@ -60,7 +60,7 @@
                     "name": "Jump",
                     "type": "Button",
                     "id": "f1ba0d36-48eb-4cd5-b651-1c94a6531f70",
-                    "expectedControlType": "Button",
+                    "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
                     "initialStateCheck": false,
@@ -120,6 +120,16 @@
                     "name": "InTunnelMoveRight",
                     "type": "Button",
                     "id": "96d3d430-d9c7-4ab6-9074-c9945041f0f3",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false,
+                    "priority": 0
+                },
+                {
+                    "name": "InTunnelJump",
+                    "type": "Button",
+                    "id": "daacf523-e3d5-4c9a-9410-01caf73fff39",
                     "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
@@ -554,6 +564,39 @@
                     "processors": "",
                     "groups": ";Keyboard&Mouse",
                     "action": "InTunnelMoveRight",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "f782ee5f-4f0e-4907-8440-8fd08c672e9b",
+                    "path": "<Keyboard>/space",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";Keyboard&Mouse",
+                    "action": "InTunnelJump",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "5afde425-4624-4216-a387-31cfa2810b10",
+                    "path": "<Keyboard>/w",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";Keyboard&Mouse",
+                    "action": "InTunnelJump",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "b21b8dd9-a44c-402a-8bf5-53e145362159",
+                    "path": "<Keyboard>/upArrow",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";Keyboard&Mouse",
+                    "action": "InTunnelJump",
                     "isComposite": false,
                     "isPartOfComposite": false
                 }
