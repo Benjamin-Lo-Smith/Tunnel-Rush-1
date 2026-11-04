@@ -17,7 +17,9 @@ public class SectionTrigger : MonoBehaviour
         if (other.gameObject.CompareTag("NewWallTrigger"))
         {
             int index = Random.Range(0, TunnelSections.Length);
+            int randRot = Random.Range(0, 360);
             Instantiate(TunnelSections[index], new Vector3(0, 0, -22), Quaternion.identity);
+
         }
     }
 }
