@@ -17,8 +17,11 @@ public class SectionTrigger : MonoBehaviour
         if (other.gameObject.CompareTag("NewWallTrigger"))
         {
             int index = Random.Range(0, TunnelSections.Length);
-            int randRot = Random.Range(0, 360);
+
+            //TunnelSections[index].transform.RotateAround(Vector3.zero, Vector3.up, 90);
+            
             Instantiate(TunnelSections[index], new Vector3(0, 0, -22), Quaternion.identity);
+            //TunnelSections[index].transform.localRotation = Quaternion.Euler(0, 0, 90);
 
         }
     }

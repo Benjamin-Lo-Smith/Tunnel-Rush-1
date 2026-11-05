@@ -406,15 +406,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6537580358508492900, guid: 6160106350eb8314ba154fb86db99954, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: 6537580358508492900, guid: 6160106350eb8314ba154fb86db99954, type: 3}
       propertyPath: m_LocalRotation.y
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: 6537580358508492900, guid: 6160106350eb8314ba154fb86db99954, type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: 6537580358508492900, guid: 6160106350eb8314ba154fb86db99954, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -5242,10 +5242,10 @@ SceneRoots:
   - {fileID: 1823255006}
   - {fileID: 1740303367}
   - {fileID: 705321177}
-  - {fileID: 286291844}
   - {fileID: 1528125190}
   - {fileID: 1087593381}
   - {fileID: 913897919}
   - {fileID: 1127439428}
   - {fileID: 1979139528}
   - {fileID: 1461327977}
+  - {fileID: 286291844}
