@@ -19,7 +19,7 @@ public class TunnelMovement : MonoBehaviour
     void Update()
     {
         
-        double timeMulti = Time.realtimeSinceStartupAsDouble;
+        double timeMulti = Time.timeSinceLevelLoad;
         transform.position += new Vector3(0,0,10) * (Time.deltaTime * (float)timeMulti * 0.1f);
     }
 
