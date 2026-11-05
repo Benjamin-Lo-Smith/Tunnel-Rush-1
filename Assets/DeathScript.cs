@@ -1,28 +1,51 @@
-//Written by Ben Smith | 11/2/26 | 10AM
+//Written by Ben Smith | 11/4/26 | 6PM
 
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
 public class DeathScript : MonoBehaviour
 {
+    [SerializeField]
+    GameObject DeathMenu;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        
+        DeathMenu.SetActive(false);
     }
 
     // Update is called once per frame
     void Update()
     {
-        
+
     }
     private void OnTriggerEnter(Collider collision)
     {
-        //NOTE: the object called TestPlayer needs to be equipped with the built-in tag called 'Player'
-        if (collision.gameObject.tag == "Player") //if player colides with object, kill player
+        //NOTE: anything meant to kill the player, need to be equipped with the custom made tag 'Damage'
+        if (collision.gameObject.tag == "Damage") //if player colides with object, kill player
         {
-            SceneManager.LoadScene("DeathScreen"); //not currently linked to anything. Alternitivly, we could make a UI screen appear or just send the player to the MainMenu.
+            Time.timeScale = 0f;
+            DeathMenu.SetActive(true);
         }
+    }
+
+    public void PlayAgain()
+    {
+        Time.timeScale = 1f;
+        DeathMenu.SetActive(false);
+        SceneManager.LoadScene("tunnelrush");
+    }
+
+    public void MainMenu()
+    {
+        Time.timeScale = 1f;
+        DeathMenu.SetActive(false);
+        SceneManager.LoadScene("MainMenu");
+    }
+
+    public void QuitGame()
+    {
+        Application.Quit(); //this only works for downloaded games, so not in unity.
     }
 
 }
