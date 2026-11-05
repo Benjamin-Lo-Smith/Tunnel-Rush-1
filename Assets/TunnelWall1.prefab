@@ -124,7 +124,6 @@ GameObject:
   - component: {fileID: 3414969805840510954}
   - component: {fileID: 3600839815957072111}
   - component: {fileID: 512155370277209134}
-  - component: {fileID: 8368895199052432524}
   - component: {fileID: 462211469481796086}
   m_Layer: 0
   m_Name: Wall (1)
@@ -226,19 +225,6 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1, y: 1, z: 1}
   m_Center: {x: 0, y: 0, z: 0}
---- !u!114 &8368895199052432524
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2715890698469960707}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: cfeff0ad68017d442a7a59d66d935bfb, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::DeathScript
-  DeathMenu: {fileID: 0}
 --- !u!54 &462211469481796086
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -1198,7 +1184,6 @@ GameObject:
   - component: {fileID: 1563380158457593644}
   - component: {fileID: 1350012322487923816}
   - component: {fileID: 8652342753757769877}
-  - component: {fileID: 6862392721110235302}
   - component: {fileID: 2262616065722772717}
   m_Layer: 0
   m_Name: Wall
@@ -1300,19 +1285,6 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1, y: 1, z: 1}
   m_Center: {x: 0, y: 0, z: 0}
---- !u!114 &6862392721110235302
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8108448037700129798}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: cfeff0ad68017d442a7a59d66d935bfb, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::DeathScript
-  DeathMenu: {fileID: 0}
 --- !u!54 &2262616065722772717
 Rigidbody:
   m_ObjectHideFlags: 0
