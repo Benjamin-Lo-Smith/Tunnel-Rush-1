@@ -128,7 +128,7 @@ GameObject:
   - component: {fileID: 462211469481796086}
   m_Layer: 0
   m_Name: Wall (1)
-  m_TagString: Untagged
+  m_TagString: Damage
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -143,7 +143,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 8.440005, y: -0.34, z: 5}
-  m_LocalScale: {x: 8.8584, y: 7.2756, z: 0.5}
+  m_LocalScale: {x: 6.959602, y: 7.2756, z: 0.5}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 6537580358508492900}
@@ -238,6 +238,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cfeff0ad68017d442a7a59d66d935bfb, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DeathScript
+  DeathMenu: {fileID: 0}
 --- !u!54 &462211469481796086
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -1201,7 +1202,7 @@ GameObject:
   - component: {fileID: 2262616065722772717}
   m_Layer: 0
   m_Name: Wall
-  m_TagString: Untagged
+  m_TagString: Damage
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -1216,7 +1217,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 8.440005, y: -16.63731, z: 5}
-  m_LocalScale: {x: 8.8584, y: 7.2756, z: 0.5}
+  m_LocalScale: {x: 6.9596024, y: 7.2756, z: 0.5}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 6537580358508492900}
@@ -1311,6 +1312,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cfeff0ad68017d442a7a59d66d935bfb, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DeathScript
+  DeathMenu: {fileID: 0}
 --- !u!54 &2262616065722772717
 Rigidbody:
   m_ObjectHideFlags: 0
