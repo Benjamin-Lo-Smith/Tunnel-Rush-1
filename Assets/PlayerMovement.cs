@@ -26,7 +26,7 @@ public class PlayerMovement : MonoBehaviour
     //if the player presses the Left Arrow Key / 'A'
     public void Left(InputAction.CallbackContext cntxLeft) //cntx means context
     {
-        if (cntxLeft.started && !PauseMenuBehavior.isPaused)
+        if (cntxLeft.started && !PauseMenuBehavior.isPaused && !DeathScript.isDead)
         {
             Debug.Log("LeftMove " + cntxLeft.phase); //reports if Left Key was inputed                                
             if (bottomCenter)
@@ -83,7 +83,7 @@ public class PlayerMovement : MonoBehaviour
     //if the player presses the Right Arrow Key / 'D'
     public void Right(InputAction.CallbackContext cntxRight)
     {
-        if (cntxRight.started && !PauseMenuBehavior.isPaused)
+        if (cntxRight.started && !PauseMenuBehavior.isPaused && !DeathScript.isDead)
         {
             Debug.Log("RightMove " + cntxRight.phase);
             if (bottomCenter)
@@ -140,7 +140,7 @@ public class PlayerMovement : MonoBehaviour
     //if the player presses the Up Arrow Key / 'W' / Spacebar
     public void Jump(InputAction.CallbackContext cntxJump) //I don't actually know if the cntx need different names, just playing it safe
     {
-        if (cntxJump.started && !PauseMenuBehavior.isPaused)
+        if (cntxJump.started && !PauseMenuBehavior.isPaused && !DeathScript.isDead)
         {
             Debug.Log("Jump " + cntxJump.phase);
             if (bottomCenter)

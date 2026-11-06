@@ -8,10 +8,13 @@ public class DeathScript : MonoBehaviour
     [SerializeField]
     GameObject DeathMenu;
 
+    public static bool isDead;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         DeathMenu.SetActive(false);
+        isDead = false;
     }
 
     // Update is called once per frame
@@ -25,6 +28,7 @@ public class DeathScript : MonoBehaviour
         if (collision.gameObject.tag == "Damage") //if player colides with object, kill player
         {
             Time.timeScale = 0f;
+            isDead = true;
             DeathMenu.SetActive(true);
         }
     }
