@@ -20,7 +20,7 @@ public class PauseMenuBehavior : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (Input.GetKeyDown(KeyCode.Escape)) //when the user presses the escape key, pause the game. I know there is a better way to do this, but the tutorial I followed was slightly old.
+        if (Input.GetKeyDown(KeyCode.Escape) && !DeathScript.isDead) //when the user presses the escape key, pause the game. Also can't happen if the player is dead.(because they share a lot of buttons)
         {
             if (!isPaused)
             {

@@ -22,31 +22,41 @@ public class MenuScore : MonoBehaviour
         {
             Debug.Log("Score go up");
             score += 1;
-            scoreText.text = score.ToString(); //converts the int to a string
-            if (counter == 0)
+            scoreText.text = "Score: " + score.ToString(); //converts the int to a string
+            if (counter == 0) //goes to second placement
             {
-                transform.position = new Vector3(645f, 385f, 35f);
+                transform.position = new Vector3(226f, 109f, 35f);
                 counter += 1;
             }
-            else if (counter == 1)
+            else if (counter == 1) //goes to third placement
             {
-                transform.position = new Vector3(396f, 34f, 35f);
+                transform.position = new Vector3(396f, 29f, 35f);
                 counter += 1;
             }
-            else if (counter == 2)
+            else if (counter == 2) //goes to fourth placement
             {
-                transform.position = new Vector3(659f, 225f, 35f);
+                transform.position = new Vector3(747f, 68f, 35f);
                 counter += 1;
             }
-            else if (counter == 3)
+            else if (counter == 3) //goes to fifth placement
             {
                 transform.position = new Vector3(847f, 140f, 35f);
                 counter += 1;
             }
-            else if (counter == 4)
+            else if (counter == 4) //goes to goes to sixth placement
+            {
+                transform.position = new Vector3(721f, 237f, 35f);
+                counter += 1;
+            }
+            else if (counter == 5) //goes to seventh placement
+            {
+                transform.position = new Vector3(417f, 303f, 35f);
+                counter += 1;
+            }
+            else if (counter == 6) //goes to first & eighth placement
             {
                 transform.position = new Vector3(90f, 275f, 35f);
-                counter = 0; //this is the last position, so it resets.
+                counter = 0; //because this is the starting position, it makes a looping cycle.
             }
         }
     }
