@@ -1,4 +1,5 @@
 //Written by Ben Smith | 11/4/26 | 6PM
+//This script is directly tied to the Player (as of 11/12/26)
 
 using UnityEngine;
 using UnityEngine.SceneManagement;

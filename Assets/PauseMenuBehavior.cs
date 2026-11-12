@@ -1,4 +1,5 @@
 //written by Ben Smith | 10/22/26 | 3PM
+//This script is directly tied to an empty gameObject 'GameManager' (as of 11/12/26) - You have to drag GameManager into the on-click slot for the buttons
 
 using Unity.VisualScripting;
 using UnityEngine;
@@ -55,7 +56,7 @@ public class PauseMenuBehavior : MonoBehaviour
 
     public void QuitGame()
     {
-        Application.Quit(); //this only works for downloaded games, so not in just unity.
+        Application.Quit(); //this only works for downloaded games.
     }
 
 }
