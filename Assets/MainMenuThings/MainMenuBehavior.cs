@@ -1,3 +1,5 @@
+//Written by Ben Smith | 10/29/26 | 8PM
+
 using JetBrains.Annotations;
 using UnityEngine;
 using UnityEngine.SceneManagement;
