@@ -10,18 +10,20 @@ using UnityEngine;
 
 public class SectionTrigger : MonoBehaviour
 {
+    //Adds all tunnel sections into an array
     public GameObject[] TunnelSections;
 
+    
     private void OnTriggerEnter(Collider other)
     {
+        //Checks if the player runs into the section spawner trigger
         if (other.gameObject.CompareTag("NewWallTrigger"))
         {
+            //Chooses a random section and instantiates it
             int index = Random.Range(0, TunnelSections.Length);
 
-            //TunnelSections[index].transform.RotateAround(Vector3.zero, Vector3.up, 90);
-            
             Instantiate(TunnelSections[index], new Vector3(0, 0, -22), Quaternion.identity);
-            //TunnelSections[index].transform.localRotation = Quaternion.Euler(0, 0, 90);
+
 
         }
     }
