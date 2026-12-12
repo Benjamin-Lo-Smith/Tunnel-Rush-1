@@ -46,4 +46,4 @@ Due to this, Owen and myself, Ben, have had to make separate public forks of the
 So, despite it saying that this repository has no contributors, I assure you it has 2. You can verify this by reviewing Owen's copy at:
 https://github.com/epicowen2611/Tunnel-Rush
 
-Additionally, I have no idea why, but for some reason Owen's copy says that both my college account and my real account were contributors to the project. Despite me never signing into my real account while working on this game. Truly no idea, just some weird things.
+Additionally, I have no idea why, but for some reason Owen's copy says that both my college account and my work account were contributors to the project. Despite me never signing into my work account while working on this game. Truly no idea, just some weird things.
